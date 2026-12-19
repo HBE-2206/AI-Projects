@@ -1,0 +1,43 @@
+[submodule "01_Machine_Learning/Predictive-Maintenance-System"]
+	path = 01_Machine_Learning/Predictive-Maintenance-System
+	url = https://github.com/HBE-2206/Predictive-Maintenance-System.git
+
+[submodule "01_Machine_Learning/Titanic-Survival-Prediction"]
+	path = 01_Machine_Learning/Titanic-Survival-Prediction
+	url = https://github.com/HBE-2206/titanic-survival-prediction-ml.git
+
+[submodule "01_Machine_Learning/Flyrank-ML-Internship"]
+	path = 01_Machine_Learning/Flyrank-ML-Internship
+	url = https://github.com/HBE-2206/flyrank-ml-internship.git
+
+[submodule "02_Deep_Learning/Sentiment-Analysis-BiLSTM"]
+	path = 02_Deep_Learning/Sentiment-Analysis-BiLSTM
+	url = https://github.com/HBE-2206/sentiment-analysis-deep-learning.git
+
+[submodule "03_Computer_Vision/Fish-Detection-YOLOv5"]
+	path = 03_Computer_Vision/Fish-Detection-YOLOv5
+	url = https://github.com/HBE-2206/fish-detection-yolov5.git
+
+[submodule "03_Computer_Vision/Shisha-AR-Filter"]
+	path = 03_Computer_Vision/Shisha-AR-Filter
+	url = https://github.com/HBE-2206/Shisha-AR-Filter.git
+
+[submodule "03_Computer_Vision/Camera-GUI"]
+	path = 03_Computer_Vision/Camera-GUI
+	url = https://github.com/HBE-2206/CAMERA_gui.git
+
+[submodule "04_Robotics_Embedded_AI/ESP32-Thruster-Control"]
+	path = 04_Robotics_Embedded_AI/ESP32-Thruster-Control
+	url = https://github.com/HBE-2206/ESP32-based-Thruster-Control-with-Failsafe-Soft-Start.git
+
+[submodule "04_Robotics_Embedded_AI/OIROV-Software-Training"]
+	path = 04_Robotics_Embedded_AI/OIROV-Software-Training
+	url = https://github.com/HBE-2206/OIROV-Software-Training.git
+
+[submodule "05_Data_Science_Analytics/AI-Learning-Dashboard"]
+	path = 05_Data_Science_Analytics/AI-Learning-Dashboard
+	url = https://github.com/HBE-2206/Hazem-Mohamed.git
+
+[submodule "06_Learning_Resources/Python-for-AI"]
+	path = 06_Learning_Resources/Python-for-AI
+	url = https://github.com/HBE-2206/Python-for-AI.git

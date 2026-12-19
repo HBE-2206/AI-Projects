@@ -1,134 +1,78 @@
-# AI & Machine Learning Projects
+# Hazem Elshafey — AI & Engineering Projects Portfolio
 
-A hands-on portfolio of **19 Machine Learning projects**, plus additional data-preprocessing and feature-engineering work. This repository documents practical experiments in supervised learning, unsupervised learning, natural language processing, recommendation systems, and applied data analysis.
+A unified index of my projects across Machine Learning, Deep Learning, Computer Vision, Robotics & Embedded AI, Automation, and Data Science.
 
-> **Focus:** Machine Learning foundations and applied AI. Computer Vision projects are highlighted separately in the author's profile and dedicated repositories.
+**Primary focus:** AI & Computer Vision Engineering  
+**Supporting focus:** Robotics & Embedded AI
 
-## Project Index
+> This repository brings the projects together as a curated portfolio using Git submodules. Each project remains in its original repository, preserving its history, files, issues, and independent development.
 
-All 19 projects below are stored under `projects/`. Open a project folder for its notebook, project-specific README, and dataset files where included.
+## Portfolio Sections
 
-| # | Project | Area | Notebook / Folder |
-|---:|---|---|---|
-| 01 | [Rock vs. Mine Prediction](projects/01-rock-vs-mine/) | Binary classification / signal data | Logistic Regression |
-| 02 | [Diabetes Prediction](projects/02-diabetes-prediction/) | Healthcare classification | Classification |
-| 03 | [House Price Prediction](projects/03-house-price-prediction/) | Regression | Price estimation |
-| 04 | [Fake News Prediction](projects/04-fake-news-prediction/) | NLP / text classification | News classification |
-| 05 | [Loan Status Prediction](projects/05-loan-status-prediction/) | Financial classification | Loan approval |
-| 06 | [Wine Quality Prediction](projects/06-wine-quality-prediction/) | Classification / quality analysis | Quality prediction |
-| 07 | [Car Price Prediction](projects/07-car-price-prediction/) | Regression | Price estimation |
-| 08 | [Gold Price Prediction](projects/08-gold-price-prediction/) | Regression / financial data | Price prediction |
-| 09 | [Credit Card Fraud Detection](projects/09-credit-card-fraud-detection/) | Classification / imbalanced data | Fraud detection |
-| 10 | [Heart Disease Prediction](projects/10-heart-disease-prediction/) | Healthcare classification | Risk classification |
-| 11 | [Medical Insurance Cost Prediction](projects/11-medical-insurance-cost/) | Regression | Cost estimation |
-| 12 | [BigMart Sales Prediction](projects/12-bigmart-sales/) | Regression / retail analytics | Sales prediction |
-| 13 | [Customer Segmentation](projects/13-customer-segmentation/) | Unsupervised learning | K-Means clustering |
-| 14 | [Parkinson's Disease Detection](projects/14-parkinsons-detection/) | Healthcare classification | Disease classification |
-| 15 | [Titanic Survival Prediction](projects/15-titanic-survival/) | Binary classification | Survival prediction |
-| 16 | [Calories Burnt Prediction](projects/16-calories-burnt/) | Regression | Calories estimation |
-| 17 | [Spam Mail Prediction](projects/17-spam-mail/) | NLP / text classification | Spam detection |
-| 18 | [Movie Recommendation System](projects/18-movie-recommendation/) | Recommendation systems | Recommendations |
-| 19 | [Breast Cancer Classification](projects/19-breast-cancer-classification/) | Healthcare classification | Logistic Regression |
+### 01 — Machine Learning
+- [19 Machine Learning Projects](./projects/) — classification, regression, clustering, NLP and recommendation exercises.
+- [Predictive Maintenance System](./01_Machine_Learning/Predictive-Maintenance-System/) — manufacturing predictive-maintenance project.
+- [Titanic Survival Prediction](./01_Machine_Learning/Titanic-Survival-Prediction/) — notebook, training scripts and app.
+- [Flyrank ML Internship](./01_Machine_Learning/Flyrank-ML-Internship/) — applied ML/data workflow and research artifacts.
 
-## Additional Projects
+### 02 — Deep Learning
+- [Sentiment Analysis — BiLSTM](./02_Deep_Learning/Sentiment-Analysis-BiLSTM/) — IMDb sentiment analysis project.
 
-These earlier projects remain at the repository root and are intentionally kept separate from the numbered collection:
+### 03 — Computer Vision
+- [Fish Detection — YOLOv5](./03_Computer_Vision/Fish-Detection-YOLOv5/) — fish detection inference and notebook.
+- [Shisha AR Filter](./03_Computer_Vision/Shisha-AR-Filter/) — computer-vision / augmented-reality filter experiment.
+- [Camera GUI](./03_Computer_Vision/Camera-GUI/) — camera interface project.
 
-- [Data Cleaning, Preprocessing & Feature Engineering](01-data-cleaning-preprocessing-feature-engineering/) — practical workflows using Titanic and California Housing datasets, including pipelines and leakage prevention.
-- [Rock vs. Mine Prediction — standalone version](02-rock-vs-mine-prediction/) — an additional copy of the sonar classification exercise.
+### 04 — Robotics & Embedded AI
+- [ESP32 Thruster Control](./04_Robotics_Embedded_AI/ESP32-Thruster-Control/) — control simulation and safety-oriented documentation. See its README for current implementation limits.
+- [OIROV Software Training](./04_Robotics_Embedded_AI/OIROV-Software-Training/) — embedded/software training materials and robot exercises.
 
-## Repository Structure
+### 05 — Data Science & Analytics
+- [AI Learning Dashboard](./05_Data_Science_Analytics/AI-Learning-Dashboard/) — dashboard application for tracking AI learning progress.
 
-```text
-AI-Projects/
-├── README.md
-├── 01-data-cleaning-preprocessing-feature-engineering/
-├── 02-rock-vs-mine-prediction/
-└── projects/
-    ├── 01-rock-vs-mine/
-    ├── 02-diabetes-prediction/
-    ├── 03-house-price-prediction/
-    ├── ...
-    └── 19-breast-cancer-classification/
-```
+### 06 — Learning Resources
+- [Python for AI](./06_Learning_Resources/Python-for-AI/) — Python learning notes, notebooks and exercises.
 
-Each numbered project has:
-- A Jupyter Notebook containing the workflow.
-- A project-level `README.md` with an overview and run notes.
-- A `data/` directory when data files are included or expected.
+### 07 — Automation
+No standalone automation project repository is linked in this portfolio yet. This section is reserved for n8n and workflow-automation projects as they are published.
 
-## Getting Started
+## Existing Machine Learning Collection
 
-### 1. Clone the repository
+The original 19-project collection and data-preprocessing work are retained in this repository:
+- [Open the 19-project index](./projects/)
+- [Data Cleaning, Preprocessing & Feature Engineering](./01-data-cleaning-preprocessing-feature-engineering/)
+- [Standalone Rock vs. Mine Prediction](./02-rock-vs-mine-prediction/)
+
+## Clone the Complete Portfolio
+
+Clone this repository and all linked projects:
 
 ```bash
-git clone https://github.com/HBE-2206/AI-Projects.git
+git clone --recurse-submodules https://github.com/HBE-2206/AI-Projects.git
 cd AI-Projects
 ```
 
-### 2. Set up Python
-
-Create a virtual environment (recommended):
-
-**Windows PowerShell**
-```powershell
-py -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-**macOS / Linux**
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install the dependencies
-
-The root `requirements.txt` installs the common environment for the introductory notebooks. Some projects require additional packages; install those as documented in the selected project README or notebook.
+If you already cloned it without submodules:
 
 ```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+git submodule update --init --recursive
 ```
 
-### 4. Open a notebook
-
-For example:
+To update all linked project repositories later:
 
 ```bash
-jupyter notebook projects/01-rock-vs-mine/Project_1_Rock_vs_Mine_Prediction.ipynb
+git submodule update --remote --merge
 ```
 
-Run notebook cells in order. Some projects may require downloading a dataset or installing additional libraries; check that project's README first.
+## Important Notes
+- Each submodule points to a specific commit. Updating a source repository does not silently change this portfolio; update the submodule pointer when you want to publish a newer version here.
+- Each project has its own README and dependencies. Follow the instructions inside that project.
+- Large datasets, model weights, and generated files may remain in their original repositories or be excluded according to their source repository configuration.
+- Automation and Power BI projects should be added here when their dedicated repositories are ready; this index does not claim projects that are not currently present.
 
-## Main Learning Areas
-
-- Data cleaning, exploratory data analysis, and feature engineering
-- Classification and regression workflows
-- Model evaluation and train/test validation
-- Imbalanced classification
-- Clustering and customer segmentation
-- Natural language processing fundamentals
-- Recommendation systems
-- Reproducible notebooks and project documentation
-
-## Data, Results & Responsible Use
-
-- Dataset sources, availability, and licenses vary. Review each dataset's original terms before reuse.
-- Some datasets are bundled; others may need to be downloaded separately. The project README explains known requirements.
-- Reported metrics belong to the saved notebook outputs or project documentation. Re-run the notebook to reproduce them in your environment.
-- Healthcare-related notebooks are educational demonstrations only and must not be used for medical diagnosis or treatment decisions.
-- Financial predictions are educational exercises, not investment recommendations.
-
-## Author
-
+## About
 **Hazem Elshafey**  
 AI & Computer Vision | Robotics & Embedded AI
 
-- GitHub: [@HBE-2206](https://github.com/HBE-2206)
-- LinkedIn: [Hazem Elshafey](https://www.linkedin.com/in/hazem-el-shafey-b56405331)
-- Email: [hm2502630@gmail.com](mailto:hm2502630@gmail.com)
-
----
-
-If you find this collection useful, consider starring the repository.
+- GitHub: https://github.com/HBE-2206
+- LinkedIn: https://www.linkedin.com/in/hazem-el-shafey-b56405331
