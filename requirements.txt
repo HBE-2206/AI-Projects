@@ -1,0 +1,8 @@
+# Core environment for the introductory notebooks in this repository.
+# Some projects require additional packages; see the project README/notebook.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
