@@ -84,11 +84,11 @@ source .venv/bin/activate
 
 ### 3. Install the dependencies
 
-Dependencies differ between projects. Install the libraries listed in the selected notebook or project instructions. Common packages include:
+The root `requirements.txt` installs the common environment for the introductory notebooks. Some projects require additional packages; install those as documented in the selected project README or notebook.
 
 ```bash
 python -m pip install --upgrade pip
-python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+python -m pip install -r requirements.txt
 ```
 
 ### 4. Open a notebook
