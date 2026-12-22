@@ -1,31 +1,37 @@
 # Bank Term Deposit Prediction
 
-An end-to-end machine learning project that predicts whether a bank customer will subscribe to a term deposit using demographic and campaign-related data.
+A machine learning classification project that predicts whether a bank customer will subscribe to a term deposit using demographic and campaign-related features.
 
-## Project contents
+## Project Structure
 
-- `corrected_code.ipynb` — notebook containing data exploration, preprocessing, model training, and evaluation.
-- `bank-full.csv` — Bank Marketing dataset used by the notebook (semicolon-delimited).
-- `p1.html` — HTML project report / pipeline walkthrough.
-- `GUI.pdf` — project presentation.
+```text
+Bank-Term-Deposit-Prediction/
+├── data/
+│   └── bank-full.csv
+├── notebooks/
+│   └── corrected_code.ipynb
+├── reports/
+│   └── p1.html
+├── presentation/
+│   └── GUI.pdf
+├── README.md
+└── requirements.txt
+```
 
-## Problem statement
+## Problem Statement
 
 This is a binary classification task. The target column is `y`:
 - `yes`: the customer subscribed to a term deposit.
 - `no`: the customer did not subscribe.
 
-The dataset is imbalanced, so the workflow considers class imbalance during model training.
-
 ## Workflow
 
-1. Load and explore the dataset.
-2. Remove duplicate records and handle `unknown` values.
-3. Remove `duration` to avoid using information that may not be available before a campaign contact.
-4. Separate features and target, then create stratified train/test sets.
-5. Handle numeric outliers using training-set quantiles.
-6. Scale features.
-7. Train and compare classification models.
+1. Load and explore the Bank Marketing dataset.
+2. Remove duplicate records and handle unknown values.
+3. Exclude `duration` to avoid relying on information that may not be available before a campaign contact.
+4. Split the data into stratified training and test sets.
+5. Scale numeric features and handle outliers.
+6. Train and compare classification models.
 
 ## Models
 
@@ -33,25 +39,41 @@ The dataset is imbalanced, so the workflow considers class imbalance during mode
 - Random Forest
 - XGBoost
 
-The notebook contains the implementation and evaluation code. Refer to its output cells for the measured results; no performance figures are asserted here.
+Refer to the notebook's executed output cells for measured evaluation results. No unverified performance figures are claimed here.
 
-## Run locally
+## Run Locally
+
+From this project directory:
 
 ```bash
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS / Linux
-source .venv/bin/activate
-
-pip install -r requirements.txt
-jupyter notebook corrected_code.ipynb
 ```
 
-Keep `bank-full.csv` in the same directory as the notebook.
+Windows:
+
+```bash
+.venv\\Scripts\\activate
+```
+
+macOS / Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies and launch Jupyter:
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/corrected_code.ipynb
+```
+
+The notebook expects the dataset at `data/bank-full.csv` and reads it as a semicolon-separated CSV.
+
+## Dependencies
+
+See [requirements.txt](./requirements.txt).
 
 ## Notes
 
-- The CSV is read with `sep=';'`.
-- Install XGBoost separately through the requirements file.
-- This repository is for educational and portfolio purposes; validate the pipeline and metrics before using it in a real banking workflow.
+This project is intended for educational and portfolio use. Validate data handling, class imbalance treatment and evaluation methodology before applying the model to real banking decisions.
