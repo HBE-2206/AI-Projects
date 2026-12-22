@@ -11,7 +11,7 @@ Projects are grouped by technical discipline. Standalone repositories are connec
 
 | Folder | Area | Contents |
 |---|---|---|
-| [01_Machine_Learning](./01_Machine_Learning/) | Machine Learning | Classification, regression, predictive modeling and data preprocessing |
+| [01_Machine_Learning](./01_Machine_Learning/) | Machine Learning | 20 numbered ML projects, predictive modeling and data preprocessing |
 | [02_Deep_Learning](./02_Deep_Learning/) | Deep Learning | Neural networks and NLP |
 | [03_Computer_Vision](./03_Computer_Vision/) | Computer Vision | Object detection, image processing and camera applications |
 | [04_Robotics_Embedded_AI](./04_Robotics_Embedded_AI/) | Robotics & Embedded AI | ESP32, control systems and robotics software |
@@ -21,13 +21,19 @@ Projects are grouped by technical discipline. Standalone repositories are connec
 
 ## 01 — Machine Learning
 
-- [Bank Term Deposit Prediction](./01_Machine_Learning/Bank-Term-Deposit-Prediction/) — binary classification using customer and campaign features.
+### Numbered project collection
+
+**[Machine Learning Projects — 20 Projects](./01_Machine_Learning/Projects/)**
+
+The collection contains 20 independently organized projects, numbered from `01` to `20`. See its [project index](./01_Machine_Learning/Projects/README.md) for the full list.
+
+### Other Machine Learning repositories
+
 - [Predictive Maintenance System](./01_Machine_Learning/Predictive-Maintenance-System/) — manufacturing predictive-maintenance project.
 - [Titanic Survival Prediction](./01_Machine_Learning/Titanic-Survival-Prediction/) — passenger survival classification.
 - [Flyrank ML Internship](./01_Machine_Learning/Flyrank-ML-Internship/) — applied ML and data workflow.
-- [Machine Learning Exercises](./projects/) — collection of practice projects covering classification, regression and related topics.
-- [Data Cleaning, Preprocessing & Feature Engineering](./01-data-cleaning-preprocessing-feature-engineering/) — preprocessing notebooks and datasets.
-- [Rock vs. Mine Prediction](./02-rock-vs-mine-prediction/) — sonar-based binary classification.
+- [Data Cleaning, Preprocessing & Feature Engineering](./01-data-cleaning-preprocessing-feature-engineering/) — additional preprocessing notebooks and datasets.
+- [Rock vs. Mine Prediction](./02-rock-vs-mine-prediction/) — legacy standalone copy of a sonar-based classification exercise.
 
 ## 02 — Deep Learning
 
